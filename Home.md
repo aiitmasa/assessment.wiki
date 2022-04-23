@@ -5,4 +5,4 @@
 あなたの名前を入力して、診断するボタンをおしてください。
 
 ## 診断結果
-[こちら]（）
+[こちら]（https://github.com/aiitmasa/assessment.wiki.git）
